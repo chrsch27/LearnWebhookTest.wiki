@@ -1,0 +1,3 @@
+Welcome to the LearnWebhookTest wiki!
+
+Das repositora ist nur zum Testen der Auzure functions gedacht
